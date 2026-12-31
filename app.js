@@ -1,8 +1,8 @@
 import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
-import { initPropulsionLab } from './propulsion-lab.js?v=20261231d2';
-import { initI18n, t } from './i18n.js?v=20261231d2';
-import { KOZ_OBSTACLES, buildMultiStopDijkstra } from './dijkstra.js?v=20261231d2';
+import { initPropulsionLab } from './propulsion-lab.js?v=20261231d3';
+import { initI18n, t } from './i18n.js?v=20261231d3';
+import { KOZ_OBSTACLES, buildMultiStopDijkstra } from './dijkstra.js?v=20261231d3';
 
 // Three real 3D path-planning strategies using Kibo-RPC 7th official AR marker coordinates.
 // Dijkstra 3D solver + KIZ/KOZ concept adapted from https://github.com/hamidurrk/Kibo-RPC-Python
