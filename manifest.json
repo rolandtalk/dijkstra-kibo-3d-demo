@@ -1,0 +1,9 @@
+{
+  "name": "Kibo-RPC 3D Dijkstra Demo",
+  "short_name": "Dijkstra Kibo",
+  "start_url": "/",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#071426",
+  "theme_color": "#0b2545"
+}
