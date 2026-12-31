@@ -8,7 +8,7 @@
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="theme-color" content="#0b2545" />
-  <link rel="stylesheet" href="./styles.css?v=20261231d1" />
+  <link rel="stylesheet" href="./styles.css?v=20261231d2" />
   <script type="importmap">
     {
       "imports": {
@@ -412,6 +412,15 @@
         </div>
 
         <div class="remark-item">
+          <span class="remark-key" data-i18n="rkAlgoTitle">演算法整合說明 (How hamidurrk → Demo)</span>
+          <div class="remark-algo-box" data-i18n="rkAlgoBody">
+            1. 概念對應：将 hamidurrk/Kibo-RPC-Python (vpython) 的藍色 KIZ、紅色 KOZ 障礙框與起終點，對應到官方 Kibo-RPC 7th 的 SafeArea、3 個示意 KOZ 障礙箱與 12 張 AR 標記。<br />
+            2. 3D 圖搜尋實作（dijkstra.js）：以 0.25m 體素網格（26 鄰居歐氏距離 + 0.08m 安全邊距 + 最小堆）在瀏覽器即時執行 Dijkstra，串接各檢查點並與 Naive #1→#10 比較總距離與搜尋節點數。<br />
+            3. 備註：此為受該 Python 原型啟發之 JavaScript 概念重實作（非直接複製 Python 程式碼）。
+          </div>
+        </div>
+
+        <div class="remark-item">
           <span class="remark-key" data-i18n="rkLive">線上網址 (Live URL)</span>
           <a href="https://dijkstra-kibo.usdollar.win" target="_blank" rel="noopener noreferrer" class="remark-link">
             https://dijkstra-kibo.usdollar.win ↗
@@ -461,6 +470,6 @@
     <p>正在載入 Kibo 實驗艙與官方 AR 標記貼圖...</p>
   </div>
 
-  <script type="module" src="./app.js?v=20261231d1"></script>
+  <script type="module" src="./app.js?v=20261231d2"></script>
 </body>
 </html>

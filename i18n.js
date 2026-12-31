@@ -119,6 +119,8 @@ export const I18N = {
     rkPosterTitle: '永慶高中 高二義 第四組 — 大數據分析成果海報',
     rkPosterOpen: '點擊開啟 / 下載完整 PDF ↗',
     rkKibo: '官方 KIBO-RPC 網站 (Original KIBO Site)',
+    rkAlgoTitle: '演算法整合說明 (How hamidurrk → Demo)',
+    rkAlgoBody: '1. 概念對應：將 hamidurrk/Kibo-RPC-Python (vpython) 的藍色 KIZ、紅色 KOZ 障礙框與起終點，對應到官方 Kibo-RPC 7th 的 SafeArea、3 個示意 KOZ 障礙箱與 12 張 AR 標記。\n2. 3D 圖搜尋（dijkstra.js）：以 0.25m 體素網格（26 鄰居 + 0.08m 安全邊距 + 最小堆）在瀏覽器即時執行 Dijkstra，串接各檢查點並與 Naive #1→#10 比較總距離與搜尋節點數。\n3. 說明：此為受該 Python 原型啟發的 JavaScript 概念重實作，而非直接複製原始 Python 程式碼。',
     rkLive: '線上網址 (Live URL)',
     rkHost: '託管主機 (Host)',
     rkRepo: 'GitHub 專案 (Repository)',
@@ -265,6 +267,8 @@ export const I18N = {
     rkPosterTitle: 'Yung Ching Senior High School Class 2-Yi Group 4 — Data Analytics Poster',
     rkPosterOpen: 'Open / Download Full PDF ↗',
     rkKibo: 'Original KIBO-RPC Site',
+    rkAlgoTitle: 'Algorithm Port Notes (hamidurrk → Demo)',
+    rkAlgoBody: '1. Mapping: hamidurrk/Kibo-RPC-Python (vpython) blue KIZ, red KOZ boxes, and start/goal nodes map to our official Kibo-RPC 7th SafeArea, 3 illustrative KOZ obstacle boxes, and 12 AR markers.\n2. 3D Graph Search (dijkstra.js): Runs a real 26-neighbor 3D voxel-grid Dijkstra (0.25m step, 0.08m safety margin, binary min-heap) in the browser across waypoints, comparing total distance and explored nodes against Naive #1→#10.\n3. Note: Conceptual JavaScript port inspired by the Python prototype (not copy-pasted Python code).',
     rkLive: 'Live URL',
     rkHost: 'Host Server',
     rkRepo: 'GitHub Repository',
@@ -411,6 +415,8 @@ export const I18N = {
     rkPosterTitle: '융칭고등학교 2학년 의반 4조 — 빅데이터 분석 성과 포스터',
     rkPosterOpen: '전체 PDF 열기 / 다운로드 ↗',
     rkKibo: '공식 KIBO-RPC 사이트',
+    rkAlgoTitle: '알고리즘 적용 설명 (hamidurrk → Demo)',
+    rkAlgoBody: '1. 매핑: hamidurrk/Kibo-RPC-Python(vpython)의 파란 KIZ, 빨간 KOZ 박스, 출발/목표를 공식 Kibo-RPC 7th SafeArea, 예시 KOZ 3개, 12개 AR 마커에 대응했습니다.\n2. 3D 그래프 탐색(dijkstra.js): 0.25m 복셀 그리드(26이웃, 0.08m 안전 여유, 최소 힙)로 브라우저에서 실시간 Dijkstra를 수행하고 Naive #1→#10과 거리·탐색 노드를 비교합니다.\n3. 참고: Python 원본을 직접 복사하지 않고 개념을 JavaScript로 재구현했습니다.',
     rkLive: '라이브 URL',
     rkHost: '호스팅 서버',
     rkRepo: 'GitHub 저장소',
@@ -461,7 +467,12 @@ export function applyLanguage(lang) {
   document.querySelectorAll('[data-i18n]').forEach((el) => {
     const key = el.dataset.i18n;
     const val = t(key);
-    if (typeof val === 'string') el.textContent = val;
+    if (typeof val === 'string') {
+      if (key === 'rkAlgoBody') {
+        el.style.whiteSpace = 'pre-line';
+      }
+      el.textContent = val;
+    }
   });
 
   document.querySelectorAll('.lang-btn').forEach((btn) => {
